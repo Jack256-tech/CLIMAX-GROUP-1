@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f8f9fa;
+    line-height: 1.6;
+}
+
+.nav {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+.logo img {
+    height: 70px;
+    border-radius: 50%;
+    border: 2px solid green;
+    transition: transform 0.3s ease;
+    width: 100px;
+}
+
+.logo img:hover {
+    transform: scale(1.1);
+}
+
+.bar {
+    display: flex;
+    gap: 2rem;
+}
+
+.bar a {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.bar a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color:green;
+    transition: width 0.3s ease;
+}
+
+.bar a:hover {
+    color: 0 0 8px rgba(21, 175, 55, 0.7);
+    
+}
+
+.bar a:hover::after {
+    width: 100%;
+}
+
+.banner-section {
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.banner-section video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.overlay {
+    z-index: 2;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.overlay h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    .overlay h1 {
+        font-size: 2.5rem;
+    }
+    .overlay p {
+        font-size: 1.1rem;
+    }
+}
+
+
+.display-5 {
+    font-family: 'Playfair Display', serif;
+    color: #28a745;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+
+.newsletter {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+}
+
+.newsletter input.form-control {
+    border-radius: 50px;
+    padding: 0.75rem 1.5rem;
+    border: none;
+}
+
+.newsletter button {
+    border-radius: 50px;
+    font-weight: 600;
+    padding: 0.75rem 2rem;
+    transition: all 0.3s ease;
+}
+
+.newsletter button:hover {
+    background-color: #fff;
+    color: #28a745;
+    transform: translateY(-2px);
+}
+
+
+footer {
+    background-color: #1a1a1a;
+    font-size: 0.9rem;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.about-section {
+    background-color: #fff;
+    padding: 4rem 0;
+}   
